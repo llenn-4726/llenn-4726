@@ -1,8 +1,1 @@
-## Hi there 👋
-
-<!--
-**llenn-4726/llenn-4726** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-![Texte alternatif](./home/llenn/Téléchargements/Suzuya Juzo.jpg)
+<img width="735" height="449" alt="Suzuya Juzo" src="https://github.com/user-attachments/assets/e8f6077e-cb7e-4811-83f5-800c48b353b9" />
